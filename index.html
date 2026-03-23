@@ -1,54 +1,605 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <title>Startup</title>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SA20 | South Africa's Premier T20 Cricket League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Montserrat" rel="stylesheet">
-
-    <!-- Note that the below Bootstrap file is a specific version. If you grab the most
-    current from Bootstrap website, you will see the button grow transition being a lot faster
-    than in my video. Use whichever style sheet you like best! -->
-    <!-- Bootstrap CSS from a CDN. This way you don't have to include the bootstrap file yourself -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-
-    <!-- My own stylesheet -->
-    <link href="style.css" rel="stylesheet">
-  </head>
-  <body>
-    <header class="startup text-center text-white d-flex">
-      <div class="container my-auto">
-        <div class="row">
-          <div class="col-lg-12 my-auto">
-            <h1 class="text-uppercase faded">
-              <strong>the biggest startup event of the year</strong>
-            </h1>
-            <hr>
-          </div>
-          <div class="col-lg-12 my-auto">
-
-            <!-- Begin MailChimp Signup Form -->
-<style type="text/css">
-  #mc_embed_signup{clear:left; font:14px Helvetica,Arial,sans-serif; }
-  /* Add your own MailChimp form style overrides in your site stylesheet or in this style block.
-     We recommend moving this block and the preceding CSS link to the HEAD of your HTML file. */
-</style>
-<div id="mc_embed_signup">
-<form action="https://getqr.us18.list-manage.com/subscribe/post?u=ba1bd54f257d0293918b6c41b&amp;id=189b5d7aa9" method="post" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form" class="validate" target="_blank" novalidate>
-    <div id="mc_embed_signup_scroll">
-     <!-- real people should not fill this in and expect good things - do not remove this or risk form bot signups-->
-    <div style="position: absolute; left: -5000px;" aria-hidden="true"><input type="text" name="b_ba1bd54f257d0293918b6c41b_189b5d7aa9" tabindex="-1" value=""></div>
-    <div class="clear"><input class="btn btn-primary btn-xl"type="submit" value="Find out more" name="subscribe" id="mc-embedded-subscribe" class="button"></div>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-sa">SA</span><span class="logo-20">20</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#fixtures">Fixtures</a></li>
+        <li><a href="#teams">Teams</a></li>
+        <li><a href="#standings">Standings</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#" class="btn-tickets">Get Tickets</a></li>
+      </ul>
     </div>
-</form>
-</div>
+  </nav>
 
-<!--End mc_embed_signup-->
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-particles" id="particles"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">SEASON 4 &bull; 2025-26</div>
+      <h1 class="hero-title">
+        <span class="hero-line">SOUTH AFRICA'S</span>
+        <span class="hero-line accent">BIGGEST T20</span>
+        <span class="hero-line">CRICKET LEAGUE</span>
+      </h1>
+      <p class="hero-subtitle">6 Teams &bull; 6 Cities &bull; 34 Matches &bull; 114 Players</p>
+      <div class="hero-actions">
+        <a href="#fixtures" class="btn btn-primary">View Fixtures</a>
+        <a href="#teams" class="btn btn-outline">Explore Teams</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- Live Match Banner -->
+  <section class="live-banner">
+    <div class="container">
+      <div class="live-match">
+        <div class="live-indicator">
+          <span class="live-dot"></span> LIVE
+        </div>
+        <div class="match-teams">
+          <div class="match-team">
+            <span class="team-abbr mict">MICT</span>
+            <span class="team-score">186/4</span>
+            <span class="team-overs">(18.2 ov)</span>
+          </div>
+          <span class="match-vs">vs</span>
+          <div class="match-team">
+            <span class="team-abbr jsk">JSK</span>
+            <span class="team-score">142/6</span>
+            <span class="team-overs">(15.0 ov)</span>
+          </div>
+        </div>
+        <div class="match-status">MI Cape Town need 45 runs from 10 balls</div>
+        <a href="#" class="btn btn-sm btn-primary">Watch Live</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fixtures Section -->
+  <section class="section fixtures" id="fixtures">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Schedule</span>
+        <h2 class="section-title">Upcoming <span class="accent">Fixtures</span></h2>
+      </div>
+      <div class="fixtures-grid">
+
+        <div class="fixture-card">
+          <div class="fixture-date">
+            <span class="day">26</span>
+            <span class="month">DEC</span>
+          </div>
+          <div class="fixture-details">
+            <div class="fixture-teams">
+              <div class="fixture-team">
+                <span class="dot mict-bg"></span>
+                <span>MI Cape Town</span>
+              </div>
+              <span class="fixture-vs">VS</span>
+              <div class="fixture-team">
+                <span class="dot sec-bg"></span>
+                <span>Sunrisers Eastern Cape</span>
+              </div>
+            </div>
+            <div class="fixture-meta">
+              <span>Newlands, Cape Town</span>
+              <span>18:00 SAST</span>
+            </div>
+          </div>
+          <span class="fixture-badge">Opening Match</span>
+        </div>
+
+        <div class="fixture-card">
+          <div class="fixture-date">
+            <span class="day">27</span>
+            <span class="month">DEC</span>
+          </div>
+          <div class="fixture-details">
+            <div class="fixture-teams">
+              <div class="fixture-team">
+                <span class="dot jsk-bg"></span>
+                <span>Joburg Super Kings</span>
+              </div>
+              <span class="fixture-vs">VS</span>
+              <div class="fixture-team">
+                <span class="dot pr-bg"></span>
+                <span>Paarl Royals</span>
+              </div>
+            </div>
+            <div class="fixture-meta">
+              <span>Wanderers, Johannesburg</span>
+              <span>17:30 SAST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fixture-card">
+          <div class="fixture-date">
+            <span class="day">28</span>
+            <span class="month">DEC</span>
+          </div>
+          <div class="fixture-details">
+            <div class="fixture-teams">
+              <div class="fixture-team">
+                <span class="dot dsg-bg"></span>
+                <span>Durban's Super Giants</span>
+              </div>
+              <span class="fixture-vs">VS</span>
+              <div class="fixture-team">
+                <span class="dot pc-bg"></span>
+                <span>Pretoria Capitals</span>
+              </div>
+            </div>
+            <div class="fixture-meta">
+              <span>Kingsmead, Durban</span>
+              <span>14:00 SAST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="fixture-card">
+          <div class="fixture-date">
+            <span class="day">29</span>
+            <span class="month">DEC</span>
+          </div>
+          <div class="fixture-details">
+            <div class="fixture-teams">
+              <div class="fixture-team">
+                <span class="dot pc-bg"></span>
+                <span>Pretoria Capitals</span>
+              </div>
+              <span class="fixture-vs">VS</span>
+              <div class="fixture-team">
+                <span class="dot mict-bg"></span>
+                <span>MI Cape Town</span>
+              </div>
+            </div>
+            <div class="fixture-meta">
+              <span>Centurion Park, Pretoria</span>
+              <span>18:00 SAST</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="section-footer">
+        <a href="#" class="btn btn-outline">View Full Schedule</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Teams Section -->
+  <section class="section teams" id="teams">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Franchises</span>
+        <h2 class="section-title">The <span class="accent">Teams</span></h2>
+      </div>
+      <div class="teams-grid">
+
+        <div class="team-card" style="--team-color: #004BA0">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #004BA0">MICT</div>
+          <h3 class="team-name">MI Cape Town</h3>
+          <p class="team-city">Cape Town</p>
+          <p class="team-venue">Newlands Cricket Ground</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #004BA0"></span>
+            <span class="color-dot" style="background: #D4AF37"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+        <div class="team-card" style="--team-color: #FF6B00">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #FF6B00">SEC</div>
+          <h3 class="team-name">Sunrisers Eastern Cape</h3>
+          <p class="team-city">Gqeberha</p>
+          <p class="team-venue">St George's Park</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #FF6B00"></span>
+            <span class="color-dot" style="background: #666"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+        <div class="team-card" style="--team-color: #FFC107">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #FFC107; color: #1a1a1a">JSK</div>
+          <h3 class="team-name">Joburg Super Kings</h3>
+          <p class="team-city">Johannesburg</p>
+          <p class="team-venue">Wanderers Stadium</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #FFC107"></span>
+            <span class="color-dot" style="background: #228B22"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+        <div class="team-card" style="--team-color: #1E3A8A">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #1E3A8A">DSG</div>
+          <h3 class="team-name">Durban's Super Giants</h3>
+          <p class="team-city">Durban</p>
+          <p class="team-venue">Kingsmead Cricket Ground</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #1E3A8A"></span>
+            <span class="color-dot" style="background: #DC2626"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+        <div class="team-card" style="--team-color: #DB2777">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #DB2777">PR</div>
+          <h3 class="team-name">Paarl Royals</h3>
+          <p class="team-city">Paarl</p>
+          <p class="team-venue">Boland Park</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #DB2777"></span>
+            <span class="color-dot" style="background: #3B82F6"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+        <div class="team-card" style="--team-color: #38BDF8">
+          <div class="team-card-glow"></div>
+          <div class="team-logo-placeholder" style="background: #38BDF8; color: #1a1a1a">PC</div>
+          <h3 class="team-name">Pretoria Capitals</h3>
+          <p class="team-city">Pretoria</p>
+          <p class="team-venue">Centurion Park</p>
+          <div class="team-colors">
+            <span class="color-dot" style="background: #38BDF8"></span>
+            <span class="color-dot" style="background: #1E3A8A"></span>
+          </div>
+          <a href="#" class="btn btn-sm btn-team">View Squad</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Standings Section -->
+  <section class="section standings" id="standings">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Points Table</span>
+        <h2 class="section-title">League <span class="accent">Standings</span></h2>
+      </div>
+      <div class="table-wrapper">
+        <table class="standings-table">
+          <thead>
+            <tr>
+              <th class="pos-col">#</th>
+              <th class="team-col">Team</th>
+              <th>P</th>
+              <th>W</th>
+              <th>L</th>
+              <th>NR</th>
+              <th>NRR</th>
+              <th>Pts</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="qualified">
+              <td>1</td>
+              <td class="team-col">
+                <span class="table-dot mict-bg"></span>
+                MI Cape Town
+              </td>
+              <td>10</td>
+              <td>8</td>
+              <td>2</td>
+              <td>0</td>
+              <td>+1.245</td>
+              <td class="pts">16</td>
+            </tr>
+            <tr class="qualified">
+              <td>2</td>
+              <td class="team-col">
+                <span class="table-dot pr-bg"></span>
+                Paarl Royals
+              </td>
+              <td>10</td>
+              <td>7</td>
+              <td>3</td>
+              <td>0</td>
+              <td>+0.892</td>
+              <td class="pts">14</td>
+            </tr>
+            <tr class="qualified">
+              <td>3</td>
+              <td class="team-col">
+                <span class="table-dot jsk-bg"></span>
+                Joburg Super Kings
+              </td>
+              <td>10</td>
+              <td>6</td>
+              <td>4</td>
+              <td>0</td>
+              <td>+0.341</td>
+              <td class="pts">12</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td class="team-col">
+                <span class="table-dot sec-bg"></span>
+                Sunrisers Eastern Cape
+              </td>
+              <td>10</td>
+              <td>5</td>
+              <td>5</td>
+              <td>0</td>
+              <td>-0.112</td>
+              <td class="pts">10</td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td class="team-col">
+                <span class="table-dot pc-bg"></span>
+                Pretoria Capitals
+              </td>
+              <td>10</td>
+              <td>3</td>
+              <td>7</td>
+              <td>0</td>
+              <td>-0.876</td>
+              <td class="pts">6</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td class="team-col">
+                <span class="table-dot dsg-bg"></span>
+                Durban's Super Giants
+              </td>
+              <td>10</td>
+              <td>1</td>
+              <td>9</td>
+              <td>0</td>
+              <td>-1.490</td>
+              <td class="pts">2</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="table-legend">
+          <span class="legend-item"><span class="legend-dot qualified-dot"></span> Qualified for playoffs</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Highlights -->
+  <section class="section stats-section" id="stats">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Performance</span>
+        <h2 class="section-title">Season <span class="accent">Stats</span></h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-category">Most Runs</div>
+          <div class="stat-player">Quinton de Kock</div>
+          <div class="stat-team">MI Cape Town</div>
+          <div class="stat-value">487</div>
+          <div class="stat-label">runs</div>
+          <div class="stat-bar"><div class="stat-fill" style="width: 95%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-category">Most Wickets</div>
+          <div class="stat-player">Rashid Khan</div>
+          <div class="stat-team">MI Cape Town</div>
+          <div class="stat-value">19</div>
+          <div class="stat-label">wickets</div>
+          <div class="stat-bar"><div class="stat-fill" style="width: 90%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-category">Best Strike Rate</div>
+          <div class="stat-player">Dewald Brevis</div>
+          <div class="stat-team">Paarl Royals</div>
+          <div class="stat-value">182.4</div>
+          <div class="stat-label">SR</div>
+          <div class="stat-bar"><div class="stat-fill" style="width: 85%"></div></div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-category">Best Economy</div>
+          <div class="stat-player">Marco Jansen</div>
+          <div class="stat-team">Sunrisers Eastern Cape</div>
+          <div class="stat-value">6.12</div>
+          <div class="stat-label">econ</div>
+          <div class="stat-bar"><div class="stat-fill" style="width: 80%"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News Section -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Latest</span>
+        <h2 class="section-title">News & <span class="accent">Updates</span></h2>
+      </div>
+      <div class="news-grid">
+        <article class="news-card featured">
+          <div class="news-image" style="background: linear-gradient(135deg, #00ff88 0%, #004BA0 100%)">
+            <span class="news-category">Match Report</span>
+          </div>
+          <div class="news-content">
+            <time class="news-date">25 Jan 2026</time>
+            <h3 class="news-title">MI Cape Town clinch dramatic final over victory against Paarl Royals</h3>
+            <p class="news-excerpt">A stunning knock from Quinton de Kock guided MI Cape Town to a thrilling 4-wicket win with just 2 balls to spare at Newlands.</p>
+            <a href="#" class="news-link">Read More &rarr;</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #FFC107 0%, #228B22 100%)">
+            <span class="news-category">Preview</span>
+          </div>
+          <div class="news-content">
+            <time class="news-date">24 Jan 2026</time>
+            <h3 class="news-title">Joburg Super Kings aim to seal playoff spot in final league game</h3>
+            <p class="news-excerpt">The Super Kings need just one more win to confirm their place in the knockout stages.</p>
+            <a href="#" class="news-link">Read More &rarr;</a>
+          </div>
+        </article>
+        <article class="news-card">
+          <div class="news-image" style="background: linear-gradient(135deg, #FF6B00 0%, #333 100%)">
+            <span class="news-category">Transfer</span>
+          </div>
+          <div class="news-content">
+            <time class="news-date">23 Jan 2026</time>
+            <h3 class="news-title">Sunrisers Eastern Cape sign overseas replacement for injured all-rounder</h3>
+            <p class="news-excerpt">The Gqeberha-based franchise has announced a like-for-like replacement ahead of the knockout phase.</p>
+            <a href="#" class="news-link">Read More &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Venues Section -->
+  <section class="section venues">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Grounds</span>
+        <h2 class="section-title">Iconic <span class="accent">Venues</span></h2>
+      </div>
+      <div class="venues-scroll">
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #1a3a2a, #0d1f15)"></div>
+          <div class="venue-info">
+            <h4>Newlands</h4>
+            <p>Cape Town</p>
+            <span class="venue-capacity">25,000</span>
+          </div>
+        </div>
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #2a2a1a, #1f1f0d)"></div>
+          <div class="venue-info">
+            <h4>Wanderers</h4>
+            <p>Johannesburg</p>
+            <span class="venue-capacity">34,000</span>
+          </div>
+        </div>
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #1a1a3a, #0d0d1f)"></div>
+          <div class="venue-info">
+            <h4>Kingsmead</h4>
+            <p>Durban</p>
+            <span class="venue-capacity">25,000</span>
+          </div>
+        </div>
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #3a1a2a, #1f0d15)"></div>
+          <div class="venue-info">
+            <h4>St George's Park</h4>
+            <p>Gqeberha</p>
+            <span class="venue-capacity">19,000</span>
+          </div>
+        </div>
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #2a1a3a, #150d1f)"></div>
+          <div class="venue-info">
+            <h4>Boland Park</h4>
+            <p>Paarl</p>
+            <span class="venue-capacity">10,000</span>
+          </div>
+        </div>
+        <div class="venue-card">
+          <div class="venue-image" style="background: linear-gradient(to top, #0a0a0a, transparent), linear-gradient(135deg, #1a2a3a, #0d151f)"></div>
+          <div class="venue-info">
+            <h4>Centurion Park</h4>
+            <p>Pretoria</p>
+            <span class="venue-capacity">22,000</span>
           </div>
         </div>
       </div>
-    </header>
+    </div>
+  </section>
 
-  </body>
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-sa">SA</span><span class="logo-20">20</span>
+          </a>
+          <p>South Africa's premier T20 cricket league. 6 teams, 6 cities, one unforgettable tournament.</p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Twitter">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Instagram">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="YouTube">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+            <a href="#" class="social-link" aria-label="Facebook">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#fixtures">Fixtures</a></li>
+            <li><a href="#teams">Teams</a></li>
+            <li><a href="#standings">Standings</a></li>
+            <li><a href="#stats">Stats</a></li>
+            <li><a href="#news">News</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#">About SA20</a></li>
+            <li><a href="#">Cricket South Africa</a></li>
+            <li><a href="#">Broadcast Partners</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cookie Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SA20. All rights reserved. | Powered by Cricket South Africa & SuperSport</p>
+      </div>
+    </div>
+  </footer>
 
+  <script src="script.js"></script>
+</body>
 </html>
